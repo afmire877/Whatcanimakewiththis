@@ -17,7 +17,7 @@
     "jsdom": "^13.2.0",
     "mongoose": "^5.3.8",
     "node-fetch": "^2.6.7",
-    "nodemon": "^1.18.5",
+    "nodemon": "^3.1.14",
     "request": "^2.88.0"
   },
   "devDependencies": {
